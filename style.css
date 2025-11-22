@@ -1,0 +1,16 @@
+
+div{
+    height: 400px;
+    width: 500px;
+    background-color: chocolate;
+    border:  2px solid blue ;
+    padding top: 70px;
+}
+
+section{
+    height: 400px;
+    width: 500px;
+    background-color: rgb(51, 6, 231);
+outline: 6px solid burlywood;
+
+}
